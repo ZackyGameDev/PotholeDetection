@@ -1,0 +1,35 @@
+# Project datasets, serialized models, and test outputs
+data/
+models/
+outputs/
+*.joblib
+*.pkl
+*.zip
+*.tar.gz
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Caches & logs
+.cache/
+.pytest_cache/
+.ruff_cache/
+*.log
+
+# IDE & OS metadata
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

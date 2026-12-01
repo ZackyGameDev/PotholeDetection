@@ -1,8 +1,8 @@
 # Project datasets, serialized models, and test outputs
-data/
-models/
+# data/
+# models/
 outputs/
-*.joblib
+# *.joblib
 *.pkl
 *.zip
 *.tar.gz
